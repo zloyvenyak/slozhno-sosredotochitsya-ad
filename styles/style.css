@@ -219,7 +219,7 @@
 
   .section_type_why,
   .section_type_advice {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 2.06fr);
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   }
 
   .section_type_distractions .section__title {
@@ -273,7 +273,7 @@
 
   .section_type_why,
   .section_type_advice {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 2.127fr);
+    grid-template-columns: calc((100% - 40px) / 3) minmax(0, 1fr);
   }
 
   .section_type_distractions .section__cards {
